@@ -7,7 +7,7 @@
   <!-- EN: Must designate animals. -->
   <MessageMustDesignateShooable>Funktioniert nur bei Tieren, die verscheucht werden können.</MessageMustDesignateShooable>
   <!-- EN: Warning: {0} may attack if shooed. -->
-  <MessageAnimalDangerousToShoo>Warnung: {0} kann beim Verscheuchen angreifen.</MessageAnimalDangerousToShoo>
+  <MessageAnimalDangerousToShoo>Warnung: {0} können beim Verscheuchen angreifen.</MessageAnimalDangerousToShoo>
   <!-- EN: fleeing -->
   <ShooSuccess>flüchtet</ShooSuccess>
   <!-- EN: shoo failed ({0} chance) -->
